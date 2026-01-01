@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* TŁO GLOBALNE */
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  /* Nowoczesny, jasny gradient (Blue-Slate) */
+  background: linear-gradient(180deg, #e0f6ff 0%, #eee6f5 100%);
+  background-attachment: fixed; /* Tło stoi w miejscu jak tapeta */
+  overflow-x: hidden; /* Zapobiega poziomym paskom przewijania */
+}
